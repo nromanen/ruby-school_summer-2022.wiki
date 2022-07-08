@@ -1,0 +1,1 @@
+[Merge in 2048](https://www.codewars.com/kata/55e1990978c60e5052000011)
