@@ -9,3 +9,5 @@
 * [Conditional statements](https://github.com/nromanen/ruby-school_summer-2022/wiki/Conditional-statements)
 
 * [Methods](https://github.com/nromanen/ruby-school_summer-2022/wiki/Methods)
+
+* [Classes] (https://github.com/nromanen/ruby-school_summer-2022/wiki/Classes)
