@@ -13,3 +13,5 @@
 * [Classes](https://github.com/nromanen/ruby-school_summer-2022/wiki/Classes)
 
 * [Modules](https://github.com/nromanen/ruby-school_summer-2022/wiki/Modules)
+
+* [Exceptions](https://github.com/nromanen/ruby-school_summer-2022/wiki/Exceptions)
