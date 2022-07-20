@@ -1,4 +1,4 @@
-Task 1. Переробити ConsoleInput таким чином, щоб при невірно набраному форматі даних, викидалася помилка з повідомленням.
+Task 1. Переробити [ConsoleInput](https://github.com/nromanen/ruby-school_summer-2022/wiki/Modules) таким чином, щоб при невірно заданому форматі даних викидалася помилка зі зрозумілим повідомленням.
 
 Task 2. Створити клас PhoneFormatException, який наслідується від StandardError.
 
