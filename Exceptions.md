@@ -16,7 +16,7 @@ Phone number <тут повинно бути значення номера, як
 
 user = User.new('Name')
 
-user.phone = '+380678765567' - буде генерувати виключення з повідомленням Phone number +380678765567 incorrect. You should enter phone in format +38dddddddddd
+user.phone = '380678765567' - буде генерувати виключення з повідомленням Phone number 380678765567 incorrect. You should enter phone in format +38dddddddddd
 
 
 
